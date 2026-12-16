@@ -1,0 +1,7 @@
+# Tek sayfalik uygulama: bilinmeyen yollar giris sayfasina.
+#
+# Bu satir Cloudflare *Pages* icindi. Worker'da 200'luk yeniden yazma
+# desteklenmiyor; ayni isi wrangler.toml icindeki
+# not_found_handling = "single-page-application" yapiyor.
+#
+# /*  /index.html  200

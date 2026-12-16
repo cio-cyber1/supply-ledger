@@ -1,0 +1,15 @@
+{
+  "name": "supply-ledger",
+  "productName": "Supply Ledger",
+  "version": "1.2.1",
+  "description": "Production batch, stock, sales, customer ledger, cheque and cash tracking for garment workshops (Electron and static web app)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "cio-cyber1",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}

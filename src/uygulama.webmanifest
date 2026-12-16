@@ -1,0 +1,32 @@
+{
+  "name": "Supply Ledger",
+  "short_name": "Supply Ledger",
+  "description": "Production batch, stock, sales, customer ledger, cheque and cash tracking for garment workshops",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f5fa",
+  "theme_color": "#0f2544",
+  "icons": [
+    { "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikon/ikon-maskeli-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Yeni Satış",
+      "short_name": "Satış",
+      "url": "./index.html?kisayol=satis",
+      "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Stok Takibi",
+      "short_name": "Stok",
+      "url": "./index.html?kisayol=stok",
+      "icons": [{ "src": "ikon/ikon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

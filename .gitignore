@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Electron build output
+dist/
+out/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
